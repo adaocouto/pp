@@ -1,6 +1,6 @@
 <!-- NomeDoApp = "Política de Privacidade" -->
-<!-- AndroidVersionName = "1.016.12.11"; VersionName = "1.016.12.11" -->
-<!-- AndroidVersionCode = "263451929"; VersionCode = "263451929"; Timestamp = "2026-12-11T19:29:15-03:00" -->
+<!-- AndroidVersionName = "1.016.12.16"; VersionName = "1.016.12.16" -->
+<!-- AndroidVersionCode = "263501723"; VersionCode = "263501723"; Timestamp = "2026-12-16T17:23:27-03:00" -->
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -63,6 +63,21 @@
 .toc > summary:focus-visible,a:focus-visible{outline:2px solid var(--azul2);outline-offset:2px}
 section[id]:focus{outline:none}
 @media print{section,details.toc{overflow:visible;box-shadow:none}.apps-list .app-item{break-inside:avoid}header{break-after:avoid}h2{break-after:avoid}}
+@media screen {
+  .toc > summary:focus-visible, a:focus-visible, button:focus-visible {outline:2px solid var(--azul2);outline-offset:2px}
+  section[tabindex="-1"]:focus-visible {outline:2px solid var(--azul2);outline-offset:2px}
+}
+</style>
+<style id="external-link-confirm-style">
+#external-link-confirm{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(420px,calc(100% - 32px));max-width:none;max-height:calc(100% - 32px);overflow:auto;padding:22px;border:1px solid #cbd5e1;border-radius:18px;background:#fff;color:#1e293b;box-shadow:0 16px 44px rgba(18,44,73,.24);font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:1rem;line-height:1.55;text-align:left}
+#external-link-confirm::backdrop{background:rgba(15,23,42,.48)}
+#external-link-confirm p{font:inherit;color:inherit;margin:0 0 20px;overflow-wrap:anywhere}
+#external-link-confirm .external-confirm-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#external-link-confirm button{box-sizing:border-box;min-width:0;min-height:48px;padding:8px 10px;border:1px solid #b9cce0;border-radius:12px;background:#eff6ff;color:#1a3a6b;font:inherit;font-weight:700;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+#external-link-confirm #external-confirm-proceed{background:#1a3a6b;border-color:#1a3a6b;color:#fff}
+#external-link-confirm button:focus-visible{outline:3px solid #2563a8;outline-offset:3px}
+@media(max-width:360px){#external-link-confirm{padding:18px}}
+@media print{#external-link-confirm{display:none!important}}
 </style>
 </head>
 <body>
@@ -73,7 +88,7 @@ section[id]:focus{outline:none}
     </div>
     <header>
       <h1 id="pageTitle">Política de Privacidade</h1>
-      <p id="headerUpdated">Última atualização: 11 de dezembro de 2026</p>
+      <p id="headerUpdated">Última atualização: 16 de dezembro de 2026</p>
     </header>
 
 
@@ -165,7 +180,7 @@ section[id]:focus{outline:none}
       <section id="en-contact"><h2>16. Contact</h2><p><strong>Contact for privacy, support, and application-related matters:</strong><br><a href="mailto:adaocouto10@gmail.com">adaocouto10@gmail.com</a></p><p><strong>Institutional contact and partnerships:</strong><br>Adão Luiz Lopes Couto<br>Email: <a href="mailto:adaocouto@yahoo.com.br">adaocouto@yahoo.com.br</a><br>Phone: <a href="tel:+5522974058656">+55 22 97405-8656</a></p><a class="top-link" href="#en-index">↑ Back to index</a></section>
     </div>
 
-    <p class="rodape"><span id="footerTitle">Política de Privacidade</span><br><span id="footerPublisher">Aplicativos publicados por Adão Luiz Lopes Couto</span><br><span id="footerUpdated">Última atualização: 11 de dezembro de 2026</span></p>
+    <p class="rodape"><span id="footerTitle">Política de Privacidade</span><br><span id="footerPublisher">Aplicativos publicados por Adão Luiz Lopes Couto</span><br><span id="footerUpdated">Última atualização: 16 de dezembro de 2026</span></p>
 
     <nav class="site-links" id="footerNav" aria-label="Informações e privacidade">
       <a class="site-link site-link-wide" id="termsLink" href="https://adaocouto.github.io/ts/" target="_blank" rel="noopener noreferrer">Termos de Serviço</a>
@@ -174,15 +189,56 @@ section[id]:focus{outline:none}
     </nav>
 
 
-    <div class="signature-block"><span class="version-name">1.016.12.11</span></div>
+    <div class="signature-block"><span class="version-name">1.016.12.16</span></div>
 
     <div class="spacer-3lines" aria-hidden="true"></div>
   </main>
   <script>
+// Shared language preference for the four information pages.
+const siteLanguage = (() => {
+  const storageKey = 'adaocouto-apps-language-v1';
+  const siteOrigin = 'https://adaocouto.github.io';
+  function normalize(value) {
+    switch (String(value || '').toLowerCase()) {
+      case 'en': case 'en-us': return 'en';
+      case 'pt': case 'pt-br': return 'pt';
+      default: return null;
+    }
+  }
+  function initial(entryLanguage) {
+    let query = null, saved = null;
+    try { query = normalize(new URL(location.href).searchParams.get('lang')); } catch (_) {}
+    try { saved = normalize(localStorage.getItem(storageKey)); } catch (_) {}
+    return query || normalize(entryLanguage) || saved || 'pt';
+  }
+  function sync(language) {
+    const code = normalize(language) || 'pt';
+    try { localStorage.setItem(storageKey, code === 'en' ? 'en-US' : 'pt-BR'); } catch (_) {}
+    document.querySelectorAll('a[href]').forEach(link => {
+      let url;
+      try { url = new URL(link.getAttribute('href'), document.baseURI); } catch (_) { return; }
+      if (url.origin !== siteOrigin || !/^\/(?:eu|pp|ts|apps)(?:\/|\.html|\/index\.html)?$/i.test(url.pathname)) return;
+      url.searchParams.set('lang', code);
+      if (link.getAttribute('href') !== url.href) link.setAttribute('href', url.href);
+    });
+  }
+  function updateLocation(language, clearFragment = false, state = history.state) {
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang', normalize(language) || 'pt');
+      if (clearFragment) url.hash = '';
+      if (url.href !== location.href || state !== history.state) {
+        history.replaceState(state, '', url.href);
+      }
+    } catch (_) { /* Storage and history are optional in restricted hosts. */ }
+  }
+  return {initial, sync, updateLocation};
+})();
+
     const translatedUI = {
       pt: {
         title: 'Política de Privacidade',
-        updated: 'Última atualização: 11 de dezembro de 2026',
+        updated: 'Última atualização: 16 de dezembro de 2026',
         language: 'Idioma:',
         publisher: 'Aplicativos publicados por Adão Luiz Lopes Couto',
         about: 'Sobre mim',
@@ -195,7 +251,7 @@ section[id]:focus{outline:none}
       },
       en: {
         title: 'Privacy Policy',
-        updated: 'Last updated: December 11, 2026',
+        updated: 'Last updated: December 16, 2026',
         language: 'Language:',
         publisher: 'Applications published by Adão Luiz Lopes Couto',
         about: 'About me',
@@ -254,57 +310,97 @@ section[id]:focus{outline:none}
         button.setAttribute('aria-pressed', String(active));
       });
       if (!fromFragment) {
-        if (location.hash) {
-          try { history.replaceState(history.state, '', location.href.split('#')[0]); }
-          catch (_) { /* local-file restrictions */ }
-        }
+        saveEntryLanguage(language, true);
         window.scrollTo({top: 0, behavior: scrollBehavior()});
       }
     }
 
-    document.querySelectorAll('.top-link').forEach((link) => {
-      link.addEventListener('click', () => {
-        const index = document.getElementById(link.hash.slice(1));
-        index.open = true;
-        index.querySelector('summary').focus({preventScroll: true});
-      });
-    });
-
-    document.querySelectorAll('.toc nav a').forEach((link) => {
-      link.addEventListener('click', () => {
-        const target = document.getElementById(link.hash.slice(1));
-        if (!target) return;
-        target.setAttribute('tabindex', '-1');
-        target.focus({preventScroll:true});
-      });
-    });
-    window.addEventListener('resize', updateAnchorOffset);
-    if ('ResizeObserver' in window) {
-      new ResizeObserver(updateAnchorOffset).observe(document.getElementById('languageSelector'));
-    }
+// NV: close only the expanded disclosure that contains the focused control.
+function closeFocusedDisclosure(event) {
+  if (event.defaultPrevented || event.key !== 'Escape' || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.isComposing || event.repeat) return false;
+  const target = event.target instanceof Element ? event.target : null;
+  if (target?.closest('input, select, textarea, [contenteditable]:not([contenteditable="false"])')) return false;
+  if (window.getSelection()?.toString()) return false;
+  const disclosure = target?.closest('details[open]');
+  if (!disclosure) return false;
+  const summary = disclosure.querySelector(':scope > summary');
+  if (!summary) return false;
+  event.preventDefault();
+  disclosure.open = false;
+  summary.focus({preventScroll:true});
+  return true;
+}
+// NV: common fragment navigation for the two legal documents.
+function currentLanguage() { return document.documentElement.lang === 'en-US' ? 'en' : 'pt'; }
+function fragmentTarget(hash = location.hash) {
+  if (!hash) return null;
+  try { return document.getElementById(decodeURIComponent(hash.slice(1))); }
+  catch (_) { return null; }
+}
+function saveEntryLanguage(language, clearFragment = false) {
+  siteLanguage.sync(language);
+  siteLanguage.updateLocation(language, clearFragment, {...history.state, legalLanguage: language});
+}
+function focusDestination(target) {
+  const destination = target.matches('details.toc') ? target.querySelector(':scope > summary') : target;
+  if (!destination) return;
+  if (!destination.matches('summary')) destination.setAttribute('tabindex','-1');
+  if (document.activeElement !== destination) destination.focus({preventScroll:true});
+}
+function navigateToFragment({align = false, focus = true} = {}) {
+  const target = fragmentTarget();
+  if (!target) return;
+  const content = target.closest('.language-content');
+  if (!content) return;
+  const language = content.id === 'content-en' ? 'en' : 'pt';
+  const switched = language !== currentLanguage();
+  if (switched) setLanguage(language, true);
+  saveEntryLanguage(language);
+  if (target.matches('details.toc')) target.open = true;
+  if (focus) focusDestination(target);
+  if (align || switched) {
     updateAnchorOffset();
-
-    function navigateToFragment(initial = false) {
-      let id;
-      try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
-      const target = document.getElementById(id);
-      if (!target) return;
-      const container = target.closest('.language-content');
-      if (!container) return;
-      const lang = container.id === 'content-en' ? 'en' : 'pt';
-      const switched = !container.classList.contains('active');
-      if (switched) setLanguage(lang, true);
-      if (target.matches('details.toc')) target.open = true;
-      if (!switched && !initial) return;
-      requestAnimationFrame(() => {
-        updateAnchorOffset();
-        target.scrollIntoView({block:'start', behavior:'instant'});
-      });
+    target.scrollIntoView({block:'start', behavior:'instant'});
+  }
+}
+// Native anchors keep their browser history and modifier-click behavior.
+document.querySelectorAll('.toc nav a, .top-link').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    const target = fragmentTarget(link.hash);
+    if (!target) return;
+    if (target.matches('details.toc')) target.open = true;
+    focusDestination(target);
+  });
+});
+window.addEventListener('keydown', closeFocusedDisclosure);
+window.addEventListener('resize', updateAnchorOffset);
+if ('ResizeObserver' in window) new ResizeObserver(updateAnchorOffset).observe(document.getElementById('languageSelector'));
+updateAnchorOffset();
+window.addEventListener('hashchange', () => {
+  if (location.hash) navigateToFragment();
+});
+window.addEventListener('popstate', () => {
+  // Fragment entries are handled by hashchange; bare entries retain their language.
+  if (!location.hash) {
+    const language = siteLanguage.initial(history.state?.legalLanguage);
+    if (language !== currentLanguage()) setLanguage(language, true);
+    saveEntryLanguage(language);
+    const active = document.activeElement;
+    if (active?.closest('.language-content:not(.active)')) {
+      document.getElementById('pageTitle').setAttribute('tabindex','-1');
+      document.getElementById('pageTitle').focus({preventScroll:true});
     }
-    window.addEventListener('hashchange', () => navigateToFragment());
-    if (location.hash) navigateToFragment(true);
+  }
+});
+// A language-specific section remains an explicit content destination.
+if (fragmentTarget()?.closest('.language-content')) navigateToFragment({align:true});
+else {
+  setLanguage(siteLanguage.initial(history.state?.legalLanguage), true);
+  saveEntryLanguage(currentLanguage());
+}
 
-    let printIndexStates = [];
+let printIndexStates = [];
     window.addEventListener('beforeprint', () => {
       if (printIndexStates.length) return;
       printIndexStates = Array.from(document.querySelectorAll('details.toc'), (index) => ({index, open: index.open}));
@@ -315,5 +411,116 @@ section[id]:focus{outline:none}
       printIndexStates = [];
     });
   </script>
+<dialog id="external-link-confirm" aria-labelledby="external-confirm-message">
+  <p id="external-confirm-message">Este link abrirá uma página externa. Deseja prosseguir?</p>
+  <div class="external-confirm-actions">
+    <button type="button" id="external-confirm-cancel" autofocus>Cancelar</button>
+    <button type="button" id="external-confirm-proceed">Prosseguir</button>
+  </div>
+</dialog>
+<script>
+// M06.12 — REV41: one explicit decision before dispatching an external destination.
+(() => {
+  const dialog = document.getElementById('external-link-confirm');
+  const message = document.getElementById('external-confirm-message');
+  const cancel = document.getElementById('external-confirm-cancel');
+  const proceed = document.getElementById('external-confirm-proceed');
+  const marker = '__externalConfirmation';
+  const approved = new WeakSet();
+  let pending = null, closing = false, afterBack = null, historyGuard = false;
+  function externalDestination(link) {
+    const href = link.getAttribute('href').trim();
+    if (!href || href.startsWith('#')) return null;
+    let url;
+    try { url = new URL(href, document.baseURI); } catch (_) { return null; }
+    if (!['https:', 'http:', 'mailto:', 'tel:'].includes(url.protocol)) return false;
+    if (['http:', 'https:'].includes(url.protocol)) {
+      const current = new URL(location.href);
+      if (url.origin === current.origin && url.pathname === current.pathname && url.search === current.search && url.hash) return null;
+    }
+    return url;
+  }
+  function dispatch(request) {
+    if (!request) return;
+    const link = document.createElement('a');
+    link.href = request.url;
+    if (request.target) link.target = request.target;
+    if (request.rel) link.rel = request.rel;
+    if (request.referrerPolicy) link.referrerPolicy = request.referrerPolicy;
+    if (request.target && request.target !== '_self') link.relList.add('noopener');
+    link.hidden = true;
+    approved.add(link);
+    document.body.append(link);
+    try { link.click(); } finally { link.remove(); }
+  }
+  function restore(request) {
+    if (request?.origin?.isConnected) request.origin.focus({preventScroll:true});
+  }
+  function dismiss(accept, fromBack = false) {
+    if (!pending) return;
+    const request = pending;
+    pending = null;
+    const hasGuard = historyGuard;
+    historyGuard = false;
+    if (dialog.open) dialog.close();
+    restore(request);
+    // Keep the explicit button's transient activation for new tabs and external handlers.
+    const immediate = accept && (request.target && request.target !== '_self' || /^(mailto|tel):/i.test(request.url));
+    if (hasGuard && !fromBack && history.state?.[marker]) {
+      closing = true;
+      afterBack = accept && !immediate ? request : null;
+      history.back();
+      if (immediate) dispatch(request);
+    } else if (accept) dispatch(request);
+  }
+  function intercept(event) {
+    if (event.defaultPrevented || (event.type === 'click' && event.button !== 0) || (event.type === 'auxclick' && event.button !== 1)) return;
+    const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+    if (!link || approved.has(link)) return;
+    const destination = externalDestination(link);
+    if (destination === null) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    if (!destination || pending || closing) return;
+    const alternateTab = event.type === 'auxclick' || event.ctrlKey || event.metaKey || event.shiftKey;
+    pending = {origin:link,url:destination.href,target:alternateTab ? '_blank' : (link.getAttribute('target') || ''),rel:link.getAttribute('rel') || '',referrerPolicy:link.getAttribute('referrerpolicy') || ''};
+    const english = document.documentElement.lang.toLowerCase().startsWith('en');
+    message.textContent = english ? 'This link will open an external page. Do you want to continue?' : 'Este link abrirá uma página externa. Deseja prosseguir?';
+    cancel.textContent = english ? 'Cancel' : 'Cancelar';
+    proceed.textContent = english ? 'Continue' : 'Prosseguir';
+    dialog.lang = english ? 'en-US' : 'pt-BR';
+    try { dialog.showModal(); } catch (_) { pending = null; return; }
+    cancel.focus({preventScroll:true});
+    try { history.pushState({...history.state,[marker]:true}, '', location.href); historyGuard = true; } catch (_) { historyGuard = false; }
+  }
+  cancel.addEventListener('click', () => dismiss(false));
+  proceed.addEventListener('click', () => dismiss(true));
+  dialog.addEventListener('cancel', event => { event.preventDefault(); dismiss(false); });
+  dialog.addEventListener('close', () => { if (pending && !dialog.open) dismiss(false); });
+  window.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape' || event.key === 'BrowserBack' || (event.altKey && event.key === 'ArrowLeft')) {
+      event.preventDefault(); event.stopImmediatePropagation(); dismiss(false);
+    } else if (event.repeat && (event.key === 'Enter' || event.key === ' ')) {
+      event.preventDefault(); event.stopImmediatePropagation();
+    }
+  }, true);
+  window.addEventListener('popstate', event => {
+    if (pending || closing) {
+      event.stopImmediatePropagation();
+      if (pending) dismiss(false, true);
+      const request = afterBack;
+      closing = false; afterBack = null;
+      if (request) dispatch(request);
+    } else if (event.state?.[marker]) {
+      // A Forward visit to a former confirmation never reopens it.
+      const state = {...event.state}; delete state[marker];
+      try { history.replaceState(state, '', location.href); } catch (_) {}
+    }
+  }, true);
+  document.addEventListener('click', intercept, true);
+  document.addEventListener('auxclick', intercept, true);
+})();
+</script>
 </body>
 </html>
