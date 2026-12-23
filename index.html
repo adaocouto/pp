@@ -1,6 +1,6 @@
 <!-- NomeDoApp = "Política de Privacidade" -->
-<!-- AndroidVersionName = "1.016.12.17"; VersionName = "1.016.12.17" -->
-<!-- AndroidVersionCode = "263500807"; VersionCode = "263500807"; Timestamp = "2026-12-16T08:07:06-03:00" -->
+<!-- AndroidVersionName = "1.016.12.22"; VersionName = "1.016.12.22" -->
+<!-- AndroidVersionCode = "263561123"; VersionCode = "263561123"; Timestamp = "2026-12-22T11:23:56-03:00" -->
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -85,6 +85,16 @@ section[id]:focus{outline:none}
   html { overscroll-behavior-y: none; }
 }
 .nav55-gesture-active { scroll-behavior: auto !important; scroll-snap-type: none !important; overflow-anchor: none; }
+
+:root { --nav-ref01-safe-left: env(safe-area-inset-left, 0px); --nav-ref01-safe-right: env(safe-area-inset-right, 0px); }
+@media (any-pointer: coarse) {
+  .nav-ref01-horizontal { touch-action: pan-y pinch-zoom; }
+  main.nav-ref01-horizontal, .deck .slide.nav-ref01-horizontal, #external-link-confirm.nav-ref01-horizontal { touch-action: pinch-zoom; }
+}
+
+@media (any-pointer: coarse) {
+  body :where(div,section,article,header,footer,nav,details,summary,p,h1,h2,h3,h4,ol,ul,li,label,button,pre,a):not(:is(.table-wrap,[data-independent-horizontal-scroll],[contenteditable]:not([contenteditable="false"]))):not(:is(.table-wrap,[data-independent-horizontal-scroll],[contenteditable]:not([contenteditable="false"])) *):not(:has(input,textarea,select,[contenteditable]:not([contenteditable="false"]),.table-wrap,[data-independent-horizontal-scroll])):not(.nav-ref01-horizontal) {touch-action:pan-x pinch-zoom;}
+}
 </style>
 </head>
 <body>
@@ -95,7 +105,7 @@ section[id]:focus{outline:none}
     </div>
     <header>
       <h1 id="pageTitle">Política de Privacidade</h1>
-      <p id="headerUpdated">Última atualização: 16 de dezembro de 2026</p>
+      <p id="headerUpdated">Última atualização: 22 de dezembro de 2026</p>
     </header>
 
 
@@ -136,7 +146,7 @@ section[id]:focus{outline:none}
       <section id="pt-coleta"><h2>3. Coleta de informações</h2><p><strong>Aplicativos e cálculos:</strong> as ferramentas não exigem cadastro, login ou identificação pessoal. Não solicitam nome, CPF, prontuário, endereço, telefone ou outros identificadores pessoais como entradas dos cálculos. Os parâmetros digitados são processados no dispositivo, sem envio ao desenvolvedor ou armazenamento em seus servidores, conforme o funcionamento descrito nesta política.</p><p><strong>Acesso web:</strong> a hospedagem pode tratar dados técnicos da conexão, como o endereço IP. Isso não equivale ao envio dos valores inseridos nos cálculos.</p><p><strong>Suporte e contato:</strong> ao enviar uma mensagem, o remetente poderá fornecer nome, e-mail, telefone, conteúdo da comunicação, anexos e informações técnicas sobre dispositivo, versão ou erro. Esses dados são distintos das entradas dos aplicativos. Não envie dados identificáveis de pacientes ou terceiros.</p><a class="top-link" href="#pt-indice">↑ Voltar ao índice</a></section>
       <section id="pt-saude"><h2>4. Dados clínicos, dados de saúde e informações sensíveis</h2><p>Os aplicativos podem processar idade, peso, estatura, parâmetros laboratoriais, doses e outras informações clínicas necessárias à funcionalidade utilizada. Dados de saúde relacionados a uma pessoa identificada ou identificável são dados pessoais sensíveis; a ausência de nome ou CPF não garante anonimização.</p><p>O processamento desses parâmetros ocorre localmente. Não insira identificadores de pacientes nem combinações de informações que permitam sua identificação. Utilize somente os valores indispensáveis ao cálculo. O uso em ambiente assistencial não afasta as obrigações legais, institucionais e de sigilo profissional do usuário.</p><a class="top-link" href="#pt-indice">↑ Voltar ao índice</a></section>
       <section id="pt-uso"><h2>5. Uso das informações digitadas</h2><p>As entradas locais são utilizadas para executar cálculos, apresentar resultados e permitir a interação com a ferramenta, não para monitorar usuários, identificar pacientes ou criar perfis.</p><p>As informações fornecidas voluntariamente por canais de contato poderão ser tratadas para responder a solicitações, prestar suporte, investigar falhas, conduzir comunicações institucionais ou exercer direitos. Conforme a natureza da solicitação, o tratamento poderá fundamentar-se em providências contratuais solicitadas pelo titular, interesse legítimo quando cabível e compatível com seus direitos, cumprimento de obrigação legal ou exercício regular de direitos; quando exigido, será solicitado consentimento específico. O interesse legítimo não é base legal para dados pessoais sensíveis.</p><p>Não se solicita o envio de dados clínicos identificáveis para suporte. Se forem recebidos inadvertidamente, o tratamento será limitado às providências necessárias e legalmente admitidas, inclusive exclusão quando cabível.</p><a class="top-link" href="#pt-indice">↑ Voltar ao índice</a></section>
-      <section id="pt-retencao"><h2>6. Armazenamento e retenção</h2><p>Os aplicativos não mantêm conta de usuário nem banco de dados remoto próprio destinado a guardar os parâmetros clínicos. Os dados de cálculo são tratados no dispositivo. O encerramento da aplicação não garante, por si só, a eliminação de todos os vestígios locais.</p><p>Conforme a implementação e a configuração do dispositivo ou navegador, memória de sessão, preferências locais, armazenamento do navegador (por exemplo, localStorage ou sessionStorage), cache e backups do sistema podem conservar informações. A menção a esses mecanismos não significa que todos sejam utilizados por cada aplicativo.</p><p>Nas versões dos aplicativos que dispõem de recursos de armazenamento e recuperação de dados, as informações inseridas pelo usuário podem permanecer armazenadas localmente no dispositivo ou navegador e ser recuperadas ao reabrir o aplicativo.</p><p>Quando disponível, utilize a função <strong>Limpar dados</strong> para remover as informações locais abrangidas por essa funcionalidade. Também é possível excluir os dados pelas configurações do aplicativo, do navegador ou do sistema operacional, conforme aplicável.</p><p>Em dispositivos ou navegadores compartilhados, recomenda-se excluir as informações clínicas armazenadas antes de encerrar o uso, reduzindo o risco de acesso indevido por terceiros.</p><p>Quando existentes, backups, capturas de tela e arquivos compartilhados não são necessariamente eliminados pela função Limpar dados e devem ser gerenciados separadamente.</p><p>Mensagens e anexos de suporte poderão ser conservados pelo tempo necessário à finalidade do contato, resolução de pendências, cumprimento de obrigações legais ou exercício de direitos. Encerradas as finalidades e ausente fundamento para conservação, os dados deverão ser eliminados ou anonimizados, quando aplicável. Registros mantidos pelos provedores seguem também suas políticas e condições de retenção.</p><a class="top-link" href="#pt-indice">↑ Voltar ao índice</a></section>
+      <section id="pt-retencao"><h2>6. Armazenamento e retenção</h2><p>Os aplicativos não mantêm conta de usuário nem banco de dados remoto próprio destinado a guardar os parâmetros clínicos. Os dados de cálculo são tratados no dispositivo. O encerramento da aplicação não garante, por si só, a eliminação de todos os vestígios locais.</p><p>Conforme a implementação e a configuração do dispositivo ou navegador, memória de sessão, preferências locais, armazenamento do navegador (por exemplo, localStorage ou sessionStorage), cache e backups do sistema podem conservar informações. A menção a esses mecanismos não significa que todos sejam utilizados por cada aplicativo.</p><p>Nas versões dos aplicativos que dispõem de recursos de armazenamento e recuperação, os dados inseridos pelo usuário, suas seleções e o estado necessário à retomada da avaliação podem permanecer no dispositivo ou, nas versões web, no armazenamento local do navegador (por exemplo, localStorage, na mesma origem e perfil). Os dados podem ser recuperados ao reabrir o aplicativo. Quando não houver prazo automático de expiração definido pela implementação, poderão permanecer até serem substituídos ou excluídos.</p><p>Nos aplicativos que validam os dados para recuperação, somente os dados aceitos nessa validação são reaplicados. Conforme a implementação, registros rejeitados podem permanecer inativos ou cópias locais podem ser preservadas em determinadas situações de dados inválidos, como peso inválido.</p><p>Quando disponível, utilize a função <strong>Limpar dados</strong> para excluir os registros abrangidos por essa funcionalidade, inclusive eventuais cópias preservadas quando previstas na implementação. Essa função pode preservar preferências não clínicas, como o idioma. Quando o aplicativo informar que não foi possível confirmar a exclusão, ou em caso de dúvida, utilize as configurações de armazenamento do aplicativo, do navegador (dados do site) ou do sistema operacional, conforme aplicável.</p><p>Em dispositivos ou navegadores compartilhados, evite inserir informações identificáveis e confirme a exclusão das informações clínicas armazenadas antes de encerrar o uso, reduzindo o risco de acesso indevido por terceiros.</p><p>Quando existentes, backups, capturas de tela e arquivos compartilhados não são necessariamente eliminados pela função Limpar dados e devem ser gerenciados separadamente.</p><p>Mensagens e anexos de suporte poderão ser conservados pelo tempo necessário à finalidade do contato, resolução de pendências, cumprimento de obrigações legais ou exercício de direitos. Encerradas as finalidades e ausente fundamento para conservação, os dados deverão ser eliminados ou anonimizados, quando aplicável. Registros mantidos pelos provedores seguem também suas políticas e condições de retenção.</p><a class="top-link" href="#pt-indice">↑ Voltar ao índice</a></section>
       <section id="pt-compartilhamento"><h2>7. Compartilhamento de dados</h2><p>As ferramentas não vendem dados pessoais nem compartilham as entradas clínicas com anunciantes ou parceiros para fins comerciais. O funcionamento dos serviços web e dos canais de contato envolve provedores de hospedagem e comunicação, que podem tratar os dados técnicos ou de contato necessários à prestação de seus serviços.</p><p>Informações de suporte poderão ser disponibilizadas a prestadores estritamente necessários ao atendimento ou a autoridades quando houver obrigação legal, ordem válida ou fundamento jurídico aplicável. O compartilhamento deve limitar-se ao necessário para a finalidade pertinente. Não há autorização genérica para compartilhar dados de saúde.</p><p>Ao copiar, exportar ou compartilhar informações por iniciativa própria, quando esses recursos estiverem disponíveis, o usuário deve verificar o conteúdo e o destinatário e observar o sigilo profissional e as normas de proteção de dados. O serviço de destino poderá tratar essas informações conforme suas próprias condições.</p><p>Provedores externos podem tratar informações fora do Brasil, conforme suas infraestruturas e políticas. Quando houver transferência internacional sob responsabilidade do desenvolvedor, deverão ser observados os requisitos e mecanismos legais aplicáveis, inclusive os previstos na LGPD e nas normas da ANPD.</p><a class="top-link" href="#pt-indice">↑ Voltar ao índice</a></section>
       <section id="pt-rastreamento"><h2>8. Publicidade, analytics, cookies e rastreamento</h2><p>Os aplicativos não utilizam publicidade personalizada, identificadores de publicidade, pixels ou SDKs próprios de analytics e rastreamento comportamental conforme o funcionamento aqui descrito. Os resultados clínicos não são utilizados para publicidade ou criação de perfis.</p><p>As páginas de privacidade e termos não empregam cookies ou scripts de rastreamento próprios. Essa declaração não abrange mecanismos técnicos da hospedagem, navegador, sistema operacional ou páginas externas. Informações de diagnóstico disponibilizadas pela plataforma de distribuição são tratadas separadamente na seção Serviços de terceiros.</p><a class="top-link" href="#pt-indice">↑ Voltar ao índice</a></section>
       <section id="pt-permissoes"><h2>9. Permissões do dispositivo</h2><p>As ferramentas não solicitam permissões sensíveis para coletar informações pessoais. Não necessitam de acesso à câmera, microfone, localização, contatos, fotos, mensagens, dados biométricos ou arquivos pessoais para executar os cálculos descritos.</p><p>Recursos de rede podem ser necessários para carregar versões web ou abrir links externos. A existência de acesso à internet não implica, por si só, transmissão dos parâmetros clínicos. Caso futuras funcionalidades exijam permissões adicionais ou acesso a dados, a finalidade deverá ser informada e as permissões e autorizações legalmente exigidas deverão ser observadas.</p><a class="top-link" href="#pt-indice">↑ Voltar ao índice</a></section>
@@ -174,7 +184,7 @@ section[id]:focus{outline:none}
       <section id="en-collection"><h2>3. Information collection</h2><p><strong>Applications and calculations:</strong> the tools do not require registration, login or personal identification. They do not request names, taxpayer IDs, medical record numbers, addresses, telephone numbers or other personal identifiers as calculation inputs. Entered parameters are processed on the device without being sent to the developer or stored on the developer’s servers, as described in this policy.</p><p><strong>Web access:</strong> the hosting service may process technical connection data, such as IP addresses. This is not equivalent to transmitting values entered for calculations.</p><p><strong>Support and contact:</strong> when sending a message, the sender may provide a name, email address, telephone number, message content, attachments and technical information about the device, version or error. These data are distinct from application inputs. Do not send identifiable information about patients or third parties.</p><a class="top-link" href="#en-index">↑ Back to index</a></section>
       <section id="en-health"><h2>4. Clinical data, health data, and sensitive information</h2><p>The applications may process age, weight, height, laboratory parameters, doses and other clinical information necessary for the feature being used. Health information relating to an identified or identifiable person is sensitive personal data; removing a name or taxpayer ID does not necessarily anonymize it.</p><p>These parameters are processed locally. Do not enter patient identifiers or combinations of information that could identify a patient. Use only the values necessary for the calculation. Clinical use does not remove the user’s legal, institutional or professional confidentiality obligations.</p><a class="top-link" href="#en-index">↑ Back to index</a></section>
       <section id="en-use"><h2>5. Use of entered information</h2><p>Local inputs are used to perform calculations, display results and enable interaction with the tool, not to monitor users, identify patients or create profiles.</p><p>Information voluntarily provided through contact channels may be processed to respond to inquiries, provide support, investigate issues, conduct institutional communications or exercise rights. Depending on the request, the legal basis may be contractual steps requested by the data subject, legitimate interests where applicable and compatible with their rights, compliance with legal obligations, or the lawful exercise of rights; specific consent will be requested when required. Legitimate interests are not a legal basis for processing sensitive personal data under the LGPD.</p><p>Identifiable clinical information is not requested for support. If received inadvertently, processing will be limited to necessary and legally permitted measures, including deletion where applicable.</p><a class="top-link" href="#en-index">↑ Back to index</a></section>
-      <section id="en-retention"><h2>6. Storage and retention</h2><p>The applications do not maintain user accounts or a proprietary remote database for storing clinical parameters. Calculation data are processed on the device. Closing an application does not by itself guarantee removal of all local traces.</p><p>Depending on implementation and device or browser settings, session memory, local preferences, browser storage (such as localStorage or sessionStorage), caches and system backups may retain information. Mentioning these mechanisms does not mean that every application uses them all.</p><p>In versions of the applications that provide data storage and recovery features, information entered by users may remain stored locally on the device or browser and be restored when the application is reopened.</p><p>Where available, use the <strong>Clear data</strong> function to remove local information covered by this feature. Data may also be deleted through the application, browser, or operating system settings, as applicable.</p><p>When using shared devices or browsers, users are advised to delete stored clinical information before ending their session to reduce the risk of unauthorized access by third parties.</p><p>Where they exist, backups, screenshots and shared files are not necessarily removed by the Clear data function and must be managed separately.</p><p>Support messages and attachments may be retained for as long as necessary to fulfill the purpose of the contact, resolve outstanding matters, comply with legal obligations or exercise rights. Once those purposes have ended and no legal basis for retention remains, the data must be deleted or anonymized where applicable. Records held by providers are also subject to their own policies and retention terms.</p><a class="top-link" href="#en-index">↑ Back to index</a></section>
+      <section id="en-retention"><h2>6. Storage and retention</h2><p>The applications do not maintain user accounts or a proprietary remote database for storing clinical parameters. Calculation data are processed on the device. Closing an application does not by itself guarantee removal of all local traces.</p><p>Depending on implementation and device or browser settings, session memory, local preferences, browser storage (such as localStorage or sessionStorage), caches and system backups may retain information. Mentioning these mechanisms does not mean that every application uses them all.</p><p>In versions of the applications that provide storage and recovery features, user-entered data, selections, and the state needed to resume an assessment may remain on the device or, in web versions, in the browser's local storage (for example, localStorage, within the same origin and profile). Data may be restored when the application is reopened. Where the implementation defines no automatic expiration period, data may remain until replaced or deleted.</p><p>In applications that validate data for recovery, only data accepted by that validation are reapplied. Depending on the implementation, rejected records may remain inactive, or local copies may be preserved in certain cases of invalid data, such as invalid weight.</p><p>Where available, use the <strong>Clear data</strong> function to delete the records covered by that feature, including any preserved copies where provided for by the implementation. This function may preserve non-clinical preferences, such as language. If the application reports that deletion could not be confirmed, or if in doubt, use the storage settings of the application, browser (site data), or operating system, as applicable.</p><p>When using shared devices or browsers, avoid entering identifiable information and confirm deletion of stored clinical information before ending use to reduce the risk of unauthorized access by third parties.</p><p>Where they exist, backups, screenshots and shared files are not necessarily removed by the Clear data function and must be managed separately.</p><p>Support messages and attachments may be retained for as long as necessary to fulfill the purpose of the contact, resolve outstanding matters, comply with legal obligations or exercise rights. Once those purposes have ended and no legal basis for retention remains, the data must be deleted or anonymized where applicable. Records held by providers are also subject to their own policies and retention terms.</p><a class="top-link" href="#en-index">↑ Back to index</a></section>
       <section id="en-sharing"><h2>7. Data sharing</h2><p>The tools do not sell personal data or share clinical inputs with advertisers or partners for commercial purposes. Web services and contact channels involve hosting and communications providers, which may process technical or contact information necessary to deliver their services.</p><p>Support information may be made available to providers strictly necessary for handling the request or to authorities where a legal obligation, valid order or applicable legal basis exists. Disclosure must be limited to what is necessary for the relevant purpose. There is no blanket authorization to share health data.</p><p>When users choose to copy, export or share information, where such features are available, they must check the content and recipient and comply with professional confidentiality and data protection requirements. The receiving service may process this information under its own terms.</p><p>External providers may process information outside Brazil, depending on their infrastructure and policies. International transfers under the developer’s responsibility must meet applicable legal requirements and mechanisms, including those established by the LGPD and ANPD regulations.</p><a class="top-link" href="#en-index">↑ Back to index</a></section>
       <section id="en-tracking"><h2>8. Advertising, analytics, cookies, and tracking</h2><p>The applications do not use personalized advertising, advertising identifiers, pixels or developer-integrated behavioral analytics and tracking SDKs, as described in this policy. Clinical results are not used for advertising or profiling.</p><p>The privacy and terms pages do not use their own cookies or tracking scripts. This statement does not cover technical mechanisms of the hosting service, browser, operating system or external websites. Diagnostic information made available by the distribution platform is addressed separately in the Third-party services section.</p><a class="top-link" href="#en-index">↑ Back to index</a></section>
       <section id="en-permissions"><h2>9. Device permissions</h2><p>The tools do not request sensitive permissions to collect personal information. They do not need access to the camera, microphone, location, contacts, photos, messages, biometric data or personal files to perform the calculations described here.</p><p>Network access may be necessary to load web versions or open external links. Internet access alone does not imply transmission of clinical parameters. If future features require additional permissions or data access, their purposes must be disclosed and legally required permissions and authorizations obtained.</p><a class="top-link" href="#en-index">↑ Back to index</a></section>
@@ -187,7 +197,7 @@ section[id]:focus{outline:none}
       <section id="en-contact"><h2>16. Contact</h2><p><strong>Contact for privacy, support, and application-related matters:</strong><br><a href="mailto:adaocouto10@gmail.com">adaocouto10@gmail.com</a></p><p><strong>Institutional contact and partnerships:</strong><br>Adão Luiz Lopes Couto<br>Email: <a href="mailto:adaocouto@yahoo.com.br">adaocouto@yahoo.com.br</a><br>Phone: <a href="tel:+5522974058656">+55 22 97405-8656</a></p><a class="top-link" href="#en-index">↑ Back to index</a></section>
     </div>
 
-    <p class="rodape"><span id="footerTitle">Política de Privacidade</span><br><span id="footerPublisher">Aplicativos publicados por Adão Luiz Lopes Couto</span><br><span id="footerUpdated">Última atualização: 16 de dezembro de 2026</span></p>
+    <p class="rodape"><span id="footerTitle">Política de Privacidade</span><br><span id="footerPublisher">Aplicativos publicados por Adão Luiz Lopes Couto</span><br><span id="footerUpdated">Última atualização: 22 de dezembro de 2026</span></p>
 
     <nav class="site-links" id="footerNav" aria-label="Informações e privacidade">
       <a class="site-link site-link-wide" id="termsLink" href="https://adaocouto.github.io/ts/" target="_blank" rel="noopener noreferrer">Termos de Serviço</a>
@@ -196,7 +206,7 @@ section[id]:focus{outline:none}
     </nav>
 
 
-    <div class="signature-block"><span class="version-name">1.016.12.17</span></div>
+    <div class="signature-block"><span class="version-name">1.016.12.22</span></div>
 
     <div class="spacer-3lines" aria-hidden="true"></div>
   </main>
@@ -204,7 +214,7 @@ section[id]:focus{outline:none}
     const translatedUI = {
       pt: {
         title: 'Política de Privacidade',
-        updated: 'Última atualização: 16 de dezembro de 2026',
+        updated: 'Última atualização: 22 de dezembro de 2026',
         language: 'Idioma:',
         publisher: 'Aplicativos publicados por Adão Luiz Lopes Couto',
         about: 'Sobre mim',
@@ -217,7 +227,7 @@ section[id]:focus{outline:none}
       },
       en: {
         title: 'Privacy Policy',
-        updated: 'Last updated: December 16, 2026',
+        updated: 'Last updated: December 22, 2026',
         language: 'Language:',
         publisher: 'Applications published by Adão Luiz Lopes Couto',
         about: 'About me',
@@ -546,103 +556,267 @@ let printIndexStates = [];
 </script>
 <script id="nav55-continuous-scroll">
 (function(){
-  'use strict';
-  const threshold=8, ratio=1.25, reverse=12, idle=80, edge=24, eps=2;
-  const speed=680, reducedSpeed=340;
-  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  let gesture=null, frame=null;
-  const limit=el=>Math.max(0,el.scrollHeight-el.clientHeight);
-  const clamp=(n,el)=>Math.max(0,Math.min(limit(el),n));
-  const stopFrame=()=>{if(frame!==null)cancelAnimationFrame(frame);frame=null;};
-  function stop(){
-    stopFrame();
-    gesture?.owner.classList.remove('nav55-gesture-active');
-    gesture=null;
+'use strict';
+// PlanoC r54: vertical core transplanted; existing REF01 horizontal lane shares contact and frame.
+const EPS=2,gestureSpeed=840,gestureReducedSpeed=420,gestureThreshold=4,gestureReverse=12,gestureHoldMs=35,gestureHoldCapMs=60,gestureReleaseMs=320,gestureReleaseGain=3.5,gestureReleaseMax=2800;
+
+const horizontalThreshold=24,ratio=1.25,reverse=12,idle=80,edge=24,eps=EPS;
+const horizontalSpeed=420,horizontalReducedSpeed=210;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const xClass='nav-ref01-horizontal',activeClass='nav55-gesture-active';
+let gesture=null,gestureFrame=null,suppress=false,keyboardObservation=null;
+const visible=el=>!!el?.isConnected&&!!el.getClientRects().length&&el.getBoundingClientRect().height>0;
+const editor=el=>!!(el?.isContentEditable||el?.matches('textarea:not([readonly]):not([disabled]),input:not([readonly]):not([disabled]):not([type=button]):not([type=submit]):not([type=reset]):not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file]):not([type=hidden]):not([type=image])'));
+const view=()=>({height:window.visualViewport?.height||innerHeight,width:window.visualViewport?.width||innerWidth,scale:window.visualViewport?.scale||1,offset:window.visualViewport?.offsetTop||0});
+const same=(a,b)=>!!a&&Math.abs(a.width-b.width)<=EPS&&a.scale===b.scale;
+function observeKeyboard(field,related){if(!editor(field)){keyboardObservation=null;return;}const v=view(),o=keyboardObservation;const carry=same(o,v)&&(o.field===field||editor(related)||o.height-v.height>=100);keyboardObservation={...v,field,height:carry?Math.max(o.height,v.height):v.height};}
+function keyboardOpen(){if(!editor(document.activeElement))return false;if(navigator.virtualKeyboard?.boundingRect?.height>0)return true;const v=view();return same(keyboardObservation,v)&&keyboardObservation.height-v.height>=100;}
+document.addEventListener('focus',e=>{if(editor(e.target))observeKeyboard(e.target,e.relatedTarget);},true);
+
+function stop(){if(gestureFrame!==null)cancelAnimationFrame(gestureFrame);gestureFrame=null;gesture?.owner?.classList.remove(activeClass);gesture=null;}
+function cancelNavigation(){
+  window.scrollTo({top:window.scrollY,left:window.scrollX,behavior:'instant'});
+  if(gesture?.owner&&gesture.owner!==document.scrollingElement)gesture.owner.scrollTo({top:gesture.owner.scrollTop,left:gesture.owner.scrollLeft,behavior:'instant'});
+}
+  const marked=new Set();
+  const limit=(el,axis)=>Math.max(0,axis==='x'?el.scrollWidth-el.clientWidth:el.scrollHeight-el.clientHeight);
+  const clamp=(n,el,axis)=>Math.max(0,Math.min(limit(el,axis),n));
+  const rtl=el=>getComputedStyle(el).direction==='rtl';
+  const read=(el,axis)=>axis==='y'?el.scrollTop:(rtl(el)?limit(el,'x')+el.scrollLeft:el.scrollLeft);
+  function place(el,axis,value){
+    const n=clamp(value,el,axis);
+    el.scrollTo(axis==='y'?{top:n,behavior:'instant'}:{left:rtl(el)?n-limit(el,'x'):n,behavior:'instant'});
   }
-  function scrollOwner(origin){
+  function eligibleX(el){
+    if(!el||!el.isConnected||!el.getClientRects().length||limit(el,'x')<=0)return false;
+    const css=getComputedStyle(el);
+    if(el===document.scrollingElement){
+      const bodyCSS=getComputedStyle(document.body);
+      return !/hidden|clip/.test(css.overflowX)&&!/hidden|clip/.test(bodyCSS.overflowX);
+    }
+    return /auto|scroll/.test(css.overflowX);
+  }
+  // Set the native touch policy before contact, and only on real horizontal scrollers.
+  const observed=new Set();
+  const sizeObserver=typeof ResizeObserver==='function'?new ResizeObserver(refreshSurfaces):null;
+  function refreshSurfaces(){
+    const root=document.scrollingElement;
+    const next=new Set(), watch=new Set([root,document.body].filter(Boolean));
+    if(eligibleX(root))next.add(root);
+    document.querySelectorAll('body *').forEach(el=>{
+      if(!(el instanceof HTMLElement)||el.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"]),[data-independent-horizontal-scroll]'))return;
+      const css=getComputedStyle(el);
+      if(/auto|scroll/.test(css.overflowX)||el.matches('main,.deck .slide,dialog')){
+        watch.add(el);
+        if(eligibleX(el))next.add(el);
+      }
+    });
+    for(const el of marked)if(!next.has(el)){el.classList.remove(xClass);marked.delete(el);}
+    for(const el of next)if(!marked.has(el)){el.classList.add(xClass);marked.add(el);}
+    if(sizeObserver){
+      for(const el of observed)if(!watch.has(el)){sizeObserver.unobserve(el);observed.delete(el);}
+      for(const el of watch)if(!observed.has(el)){sizeObserver.observe(el);observed.add(el);}
+    }
+  }
+  function scrollOwner(origin,axis){
     const root=document.scrollingElement;
     const modal=origin.closest('dialog[open]');
     for(let el=origin;el&&el!==root;el=el.parentElement){
-      if(el===document.body&&root!==el)continue; // The viewport owns document scrolling.
+      if(el===document.body&&root!==el)continue;
       const css=getComputedStyle(el);
-      if(/auto|scroll/.test(css.overflowX)&&el.scrollWidth>el.clientWidth+eps)return null;
-      if(/auto|scroll/.test(css.overflowY)&&limit(el)>0)return el;
+      if(axis==='x'?eligibleX(el):/auto|scroll/.test(css.overflowY)&&limit(el,'y')>0)return el;
       if(el===modal)return null;
     }
-    return modal?null:root;
+    return modal?null:axis==='x'?(eligibleX(root)?root:null):root;
   }
-  function valid(g){
-    return g.origin.isConnected&&g.owner.isConnected&&g.origin.getClientRects().length>0&&
-      !g.origin.closest('[hidden],[inert]')&&
-      !Array.from(document.querySelectorAll('dialog[open]')).some(modal=>!modal.contains(g.origin));
-  }
+const scrollLimit=el=>Math.max(0,el.scrollHeight-el.clientHeight);
+function ownerStillValid(g){return visible(g.origin)&&g.owner.isConnected&&!g.origin.closest('[hidden],[inert],details:not([open]) > :not(summary)')&&(g.owner===document.scrollingElement||visible(g.owner))&&!Array.from(document.querySelectorAll('dialog[open]')).some(modal=>!modal.contains(g.origin));}
+function gestureStep(g,elapsed){
+ if(gesture!==g||g.released||!ownerStillValid(g)||keyboardOpen()){stop();return false;}
+ if(elapsed>0)g.didHold=true;
+ const actual=g.owner.scrollTop;
+ if(Math.abs(actual-g.position)>EPS)g.position=actual;
+ const limit=scrollLimit(g.owner),speed=matchMedia('(prefers-reduced-motion: reduce)').matches?gestureReducedSpeed:gestureSpeed;
+ g.position=Math.max(0,Math.min(limit,g.position+g.direction*speed*elapsed/1000));
+ g.owner.scrollTo({top:g.position,behavior:'instant'});
+ return g.direction>0?g.position<limit:g.position>0;
+}
+function scheduleGesture(g){
+ if(gesture!==g||g.released||gestureFrame!==null||(g.direction>0?g.position>=scrollLimit(g.owner):g.position<=0))return;
+ gestureFrame=requestAnimationFrame(now=>{gestureFrame=null;if(gesture!==g)return;const holdUntil=g.lastMoveTime+g.holdDelay,elapsed=Math.min(32,Math.max(0,now-Math.max(g.lastTime,holdUntil)));g.lastTime=now;if(now<holdUntil){scheduleGesture(g);return;}if(gestureStep(g,elapsed))scheduleGesture(g);});
+}
+// Soltura sem repouso: usa a velocidade do arrasto real, com desaceleração
+// limitada. Se a continuidade em contato já começou, soltar apenas encerra.
+function finishContact(g){
+ if(!g||gesture!==g||g.released)return;
+ const now=performance.now();
+ if(!g.recognized||g.didHold||now-g.lastMoveTime>=g.holdDelay||!g.velocity||!ownerStillValid(g)||keyboardOpen()){stop();return;}
+ if(gestureFrame!==null)cancelAnimationFrame(gestureFrame);gestureFrame=null;
+ g.released=true;g.position=g.owner.scrollTop;
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const duration=reduced?gestureReleaseMs*0.65:gestureReleaseMs;
+ const speed=Math.min(gestureReleaseMax,g.velocity*gestureReleaseGain)*(reduced?0.5:1);
+ let elapsed=0,previous=now;
+ function frame(t){
+  gestureFrame=null;
+  if(gesture!==g||!ownerStillValid(g)||keyboardOpen()){stop();return;}
+  const dt=Math.min(32,Math.max(0,t-previous),duration-elapsed),limit=scrollLimit(g.owner);
+  previous=t;
+  if(Math.abs(g.owner.scrollTop-g.position)>EPS)g.position=g.owner.scrollTop;
+  const distance=speed*dt/1000*Math.max(0,1-(elapsed+dt/2)/duration);
+  elapsed+=dt;
+  g.position=Math.max(0,Math.min(limit,g.position+g.direction*distance));
+  g.owner.scrollTo({top:g.position,behavior:'instant'});
+  if(elapsed>=duration||(g.direction>0?g.position>=limit:g.position<=0)){stop();return;}
+  gestureFrame=requestAnimationFrame(frame);
+ }
+ gestureFrame=requestAnimationFrame(frame);
+}
+function handleMotion(g,x,y,event){
+ if(gesture!==g||g.released)return;
+ if(!ownerStillValid(g)||keyboardOpen()){stop();return;}
+ const dy=y-g.y,dx=x-g.x;
+ // Repouso curto. Uma sequência deliberadamente lenta mantém o movimento
+ // proporcional enquanto chegam amostras coerentes, sem impor velocidade mínima.
+ let nextHold=g.holdDelay,nextVelocity=g.velocity;
+ const stepDirection=Math.sign(y-g.sampleY);
+ if(stepDirection){
+  const now=performance.now(),sameDirection=g.sampleTime&&g.sampleDirection===stepDirection;
+  const dt=Math.max(8,now-(g.sampleTime||g.contactTime));
+  const speed=Math.abs(y-g.sampleY)*1000/dt;
+  nextVelocity=sameDirection?g.sampleSpeed*0.35+speed*0.65:speed;
+  nextHold=sameDirection?Math.min(gestureHoldCapMs,Math.max(gestureHoldMs,now-g.sampleTime+12)):gestureHoldMs;
+  g.sampleTime=now;g.sampleY=y;g.sampleDirection=stepDirection;g.sampleSpeed=nextVelocity;
+ }
+ if(!g.recognized){
+  if(Math.abs(dy)<gestureThreshold||Math.abs(dy)<Math.abs(dx)*1.25)return;
+  const selection=window.getSelection();if(selection&&!selection.isCollapsed&&selection.containsNode(g.origin,true)){stop();return;}
+  if(!event.cancelable){stop();return;}
+  event.preventDefault();g.recognized=true;g.direction=dy<0?1:-1;suppress=true;
+  cancelNavigation();const focused=document.activeElement;if(editor(focused))focused.blur();cancelNavigation();
+  g.owner.classList.add(activeClass);g.position=g.owner.scrollTop;
+ }else{
+  if(!event.cancelable){stop();return;}event.preventDefault();
+ }
+ // Cada avanço efetivo, mesmo de 1 px, reinicia o repouso; oscilações
+ // que não avançam a fronteira reconhecida não impedem a continuidade.
+ const retreat=g.direction*(y-g.extremeY);
+ if(g.lastMoveTime&&retreat===0)return;
+ if(retreat>0&&retreat<gestureReverse){
+  if(retreat<=EPS||retreat<=g.retreatPeak)return;
+  g.retreatPeak=retreat;
+  if(gestureFrame!==null)cancelAnimationFrame(gestureFrame);gestureFrame=null;
+  g.velocity=0;g.holdDelay=nextHold;g.lastMoveTime=g.lastTime=performance.now();scheduleGesture(g);return;
+ }
+ if(gestureFrame!==null)cancelAnimationFrame(gestureFrame);gestureFrame=null;
+ g.velocity=nextVelocity;g.holdDelay=nextHold;g.lastMoveTime=g.lastTime=performance.now();
+ if(retreat>=gestureReverse){g.direction=-g.direction;g.lastAppliedY=g.extremeY;}
+ g.retreatPeak=0;
+ const delta=g.lastAppliedY-y;g.lastAppliedY=g.extremeY=y;
+ if(Math.abs(g.owner.scrollTop-g.position)>EPS)g.position=g.owner.scrollTop;
+ g.position=Math.max(0,Math.min(scrollLimit(g.owner),g.position+delta));
+ g.owner.scrollTo({top:g.position,behavior:'instant'});scheduleGesture(g);
+}
   function write(g,delta){
-    if(Math.abs(g.owner.scrollTop-g.position)>eps)g.position=g.owner.scrollTop;
-    g.position=clamp(g.position+delta,g.owner);
-    g.owner.scrollTo({top:g.position,behavior:'instant'});
+    const actual=read(g.owner,g.axis);
+    if(Math.abs(actual-g.position)>eps)g.position=actual;
+    g.position=clamp(g.position+delta,g.owner,g.axis);
+    place(g.owner,g.axis,g.position);
   }
-  function canContinue(g){return g.direction>0?g.position<limit(g.owner):g.position>0;}
+  function canContinue(g){return g.direction>0?g.position<limit(g.owner,g.axis):g.position>0;}
   function schedule(g){
-    if(gesture!==g||frame!==null||!canContinue(g))return;
-    frame=requestAnimationFrame(now=>{
-      frame=null;
-      if(gesture!==g||!valid(g)){stop();return;}
+    if(gesture!==g||gestureFrame!==null||!canContinue(g))return;
+    gestureFrame=requestAnimationFrame(now=>{
+      gestureFrame=null;
+      if(gesture!==g||!ownerStillValid(g)){stop();return;}
       if(now-g.lastMove<idle){g.lastFrame=now;schedule(g);return;}
       const elapsed=Math.max(0,Math.min(32,now-Math.max(g.lastFrame,g.lastMove+idle)));
       g.lastFrame=now;
-      write(g,g.direction*(reduced.matches?reducedSpeed:speed)*elapsed/1000);
+      const rate=reduced.matches?horizontalReducedSpeed:horizontalSpeed;
+      write(g,g.direction*rate*elapsed/1000);
       schedule(g);
     });
   }
-  document.addEventListener('touchstart',event=>{
-    stop();
-    if(event.touches.length!==1||!(event.target instanceof Element))return;
-    if(event.target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"]),[data-independent-horizontal-scroll]')||String(window.getSelection()||''))return;
-    const t=event.touches[0];
-    if(t.clientX<=edge||t.clientX>=window.innerWidth-edge)return;
-    const owner=scrollOwner(event.target);
-    if(!owner||limit(owner)<=0)return;
-    gesture={origin:event.target,owner,id:t.identifier,x:t.clientX,y:t.clientY,
-      extreme:t.clientY,applied:t.clientY,direction:0,recognized:false,position:owner.scrollTop,lastMove:0,lastFrame:0};
-  },{passive:true});
-  document.addEventListener('touchmove',event=>{
-    const g=gesture;
-    if(!g||event.touches.length!==1||!valid(g)){stop();return;}
-    const t=event.touches[0];if(t.identifier!==g.id){stop();return;}
-    const dy=t.clientY-g.y,dx=t.clientX-g.x;
-    if(!g.recognized){
-      if(Math.abs(dx)>=threshold&&Math.abs(dx)>Math.abs(dy)*ratio){stop();return;}
-      if(Math.abs(dy)<threshold||Math.abs(dy)<Math.abs(dx)*ratio)return;
-      if(!event.cancelable){stop();return;}
-      g.recognized=true;g.direction=dy<0?1:-1;
-      g.owner.classList.add('nav55-gesture-active');
-      // Freeze any explicit smooth scroll at the exact current position.
-      g.owner.scrollTo({top:g.owner.scrollTop,behavior:'instant'});
-      g.position=g.owner.scrollTop;
-    }
-    if(!event.cancelable){stop();return;}
-    event.preventDefault();
-    stopFrame();g.lastMove=g.lastFrame=performance.now();
-    const retreat=g.direction*(t.clientY-g.extreme);
-    if(retreat>=reverse){g.direction=-g.direction;g.applied=g.extreme;}
-    else if(retreat>0){schedule(g);return;}
-    const delta=g.applied-t.clientY;
-    g.applied=g.extreme=t.clientY;
-    write(g,delta);schedule(g);
-  },{passive:false});
-  document.addEventListener('touchend',event=>{
-    const recognized=gesture?.recognized;
-    stop();
-    if(recognized&&event.cancelable)event.preventDefault();
-  },{passive:false});
-  document.addEventListener('touchcancel',stop,{passive:true});
-  for(const name of ['click','keydown','wheel','change','toggle'])document.addEventListener(name,stop,{capture:true,passive:true});
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
-  window.addEventListener('pagehide',stop);
-  window.addEventListener('blur',stop);
-  window.addEventListener('resize',stop);
-  // A hidden slide or closed dialog must immediately release its own scroll.
-  new MutationObserver(()=>{if(gesture&&!valid(gesture))stop();}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class','hidden','open','inert']});
+
+const protectedSurface='input,textarea,select,[contenteditable]:not([contenteditable="false"]),.table-wrap,[data-independent-horizontal-scroll]';
+window.addEventListener('touchstart',e=>{
+ stop();suppress=false;
+ if(e.touches.length!==1||!(e.target instanceof Element)||e.target.closest(protectedSurface)||keyboardOpen())return;
+ const t=e.touches[0], rootCSS=getComputedStyle(document.documentElement);
+ const left=edge+(parseFloat(rootCSS.getPropertyValue('--nav-ref01-safe-left'))||0);
+ const right=edge+(parseFloat(rootCSS.getPropertyValue('--nav-ref01-safe-right'))||0);
+ if(t.clientX<=left||t.clientX>=innerWidth-right)return;
+ const xOwner=scrollOwner(e.target,'x'),yOwner=scrollOwner(e.target,'y');
+ const owner=yOwner&&scrollLimit(yOwner)>0?yOwner:xOwner;
+ if(!owner)return;
+ gesture={origin:e.target,owner,xOwner,yOwner,axis:null,id:t.identifier,x:t.clientX,y:t.clientY,extremeY:t.clientY,direction:0,recognized:false,position:owner.scrollTop,lastTime:0,lastMoveTime:0,lastAppliedY:t.clientY,retreatPeak:0,holdDelay:gestureHoldMs,sampleY:t.clientY,sampleTime:0,sampleDirection:0,sampleSpeed:0,contactTime:performance.now(),velocity:0,didHold:false,released:false};
+},{capture:true,passive:false});
+function horizontalMotion(g,x,event){
+ if(!g.recognized){
+  if(String(window.getSelection()||'')||!g.xOwner||!marked.has(g.xOwner)||!eligibleX(g.xOwner)){stop();return;}
+  if(!event.cancelable){stop();return;}
+  g.axis='x';g.owner=g.xOwner;g.applied=g.extreme=g.x;g.direction=x>g.x?1:-1;
+  g.recognized=true;suppress=true;g.owner.classList.add(activeClass);
+  place(g.owner,'x',read(g.owner,'x'));g.position=read(g.owner,'x');
+ }
+ if(!event.cancelable){stop();return;}
+ event.preventDefault();
+ if(gestureFrame!==null)cancelAnimationFrame(gestureFrame);gestureFrame=null;
+ if(Math.abs(x-g.extreme)>=1)g.lastMove=g.lastFrame=performance.now();
+ const retreat=g.direction*(g.extreme-x);
+ if(retreat>=reverse){g.direction=-g.direction;g.applied=g.extreme;}
+ else if(retreat>0){schedule(g);return;}
+ const delta=x-g.applied;
+ g.applied=g.extreme=x;write(g,delta);schedule(g);
+}
+function routeMotion(g,x,y,e,fromPointer){
+ if(gesture!==g||g.released||!ownerStillValid(g)||keyboardOpen()){stop();return;}
+ if(g.axis==='x'){if(!fromPointer)horizontalMotion(g,x,e);return;}
+ if(g.axis==='y'){handleMotion(g,x,y,e);return;}
+ const dx=x-g.x,dy=y-g.y;
+ if(Math.abs(dx)>=horizontalThreshold&&Math.abs(dx)>Math.abs(dy)*ratio){
+   if(!fromPointer)horizontalMotion(g,x,e);return;
+ }
+ if(!g.yOwner||scrollLimit(g.yOwner)<=0)return;
+ // Let the original vertical handler collect even subthreshold samples,
+ // exactly as r54 does. Only lock the axis after recognition.
+ g.owner=g.yOwner;
+ handleMotion(g,x,y,e);
+ if(gesture===g&&g.recognized)g.axis='y';
+}
+window.addEventListener('pointermove',e=>{const g=gesture;if(g&&e.pointerType==='touch'&&e.isPrimary&&e.cancelable)routeMotion(g,e.clientX,e.clientY,e,true);},{capture:true,passive:false});
+document.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&e.isPrimary)stop();},{passive:true});
+document.addEventListener('pointerup',e=>{if(e.pointerType==='touch'&&e.isPrimary&&gesture?.recognized){if(gesture.axis==='x')stop();else finishContact(gesture);}},{passive:true});
+window.addEventListener('touchmove',e=>{
+ const g=gesture;if(!g)return;
+ if(e.touches.length!==1||!ownerStillValid(g)||keyboardOpen()){stop();return;}
+ const t=e.touches[0];if(t.identifier!==g.id){stop();return;}
+ routeMotion(g,t.clientX,t.clientY,e,false);
+},{capture:true,passive:false});
+document.addEventListener('touchend',e=>{const g=gesture,recognized=g?.recognized||suppress;if(g&&!g.released){if(g.axis==='x')stop();else finishContact(g);}if(recognized&&e.cancelable)e.preventDefault();},{passive:false});
+document.addEventListener('touchcancel',stop,{passive:true});
+document.addEventListener('contextmenu',e=>{if(gesture?.recognized&&e.cancelable)e.preventDefault();},{capture:true});
+document.addEventListener('click',e=>{if(suppress&&e.detail!==0&&(e.sourceCapabilities?.firesTouchEvents||e.pointerType==='touch')){e.preventDefault();e.stopImmediatePropagation();suppress=false;return;}stop();},true);
+document.addEventListener('keydown',e=>{if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End','Enter',' ','Escape','Tab'].includes(e.key))stop();},true);
+document.addEventListener('focusin',stop,true);
+window.addEventListener('wheel',stop,{passive:true,capture:true});
+document.addEventListener('toggle',stop,true);
+document.addEventListener('change',stop,true);
+function onResize(){observeKeyboard(document.activeElement);if(gesture&&(keyboardOpen()||!ownerStillValid(gesture)))stop();refreshSurfaces();}
+window.visualViewport?.addEventListener('resize',onResize,{passive:true});
+window.addEventListener('resize',onResize,{passive:true});
+window.addEventListener('load',refreshSurfaces,{once:true});
+document.addEventListener('toggle',refreshSurfaces,true);
+if(document.fonts?.ready)document.fonts.ready.then(refreshSurfaces);
+const cleanClass=s=>String(s||'').split(/\s+/).filter(v=>v&&v!==xClass&&v!==activeClass).sort().join(' ');
+new MutationObserver(records=>{
+ if(gesture&&!ownerStillValid(gesture))stop();
+ if(records.some(r=>r.type!=='attributes'||r.attributeName!=='class'||cleanClass(r.oldValue)!==cleanClass(r.target.getAttribute('class'))))refreshSurfaces();
+}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeOldValue:true,attributeFilter:['class','hidden','open','inert','style']});
+window.addEventListener('pagehide',stop);
+window.addEventListener('blur',stop);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
+refreshSurfaces();
 })();
 </script>
 </body>
